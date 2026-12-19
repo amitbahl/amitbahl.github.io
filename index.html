@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amit Bahl</title>
-<meta name="description" content="Amit Bahl, Key Account Manager, HRO Business Development. 20 years setting up and running contact centre and outsourcing operations from the ground up, across telecom, fintech, banking and healthcare.">
+<meta name="description" content="Amit Bahl, Key Account Manager, HRO Business Development. Starlink is an Ooredoo Group company, specialising in managed services delivered at client locations across telecom, fintech, banking and healthcare.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Amit Bahl">
 <meta property="og:description" content="Key Account Manager, HRO Business Development">
@@ -94,12 +94,14 @@
   .about { margin-top: 30px; text-align: center; }
   h2 { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--plum); margin-bottom: 10px; }
   .sum { color: var(--muted); font-size: 15px; max-width: 36ch; margin: 0 auto 16px; }
-  .chips { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-  .chips li {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 7px 13px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 14px;
+  .grid { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; }
+  .grid li {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 13px 12px; border-radius: 14px;
+    background: var(--card); border: 1px solid var(--line);
+    font-size: 14px; font-weight: 500; line-height: 1.35;
   }
-  .chips li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+  .grid li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 5px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px #FFF3DC; }
 </style>
 </head>
 <body>
@@ -139,13 +141,13 @@
   <a class="save" href="amit-bahl.vcf" download="Amit Bahl.vcf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="12" cy="10" r="2.6"/><path d="M8 16.5c.6-1.7 2.2-2.7 4-2.7s3.4 1 4 2.7"/></svg>Save to contacts</a>
 
   <section class="about" aria-labelledby="about">
-    <h2 id="about">How I can help</h2>
-    <p class="sum">20 years setting up and running contact centre and outsourcing operations from the ground up, across telecom, fintech, banking and healthcare.</p>
-    <ul class="chips">
+    <h2 id="about">How we can help</h2>
+    <p class="sum">Starlink is an Ooredoo Group company, specialising in managed services delivered at client locations across telecom, fintech, banking and healthcare.</p>
+    <ul class="grid">
+      <li>Managed services at client site</li>
       <li>Contact centre setup</li>
-      <li>Staff outsourcing (HRO)</li>
-      <li>Managed customer service</li>
-      <li>Remote delivery teams</li>
+      <li>Outsourcing and staffing</li>
+      <li>Mini GCC (Global Capability Centre)</li>
     </ul>
   </section>
 </main>
